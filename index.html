@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OTP Input Component</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="otp-container">
+        <div class="otp-header">
+            <h1 class="otp-title">Verify Your Account</h1>
+            <p class="otp-subtitle">Enter the 4-digit code sent to your device</p>
+        </div>
+
+        <form class="otp-form" id="otpForm">
+            <div class="otp-inputs">
+                <input type="text" class="otp-input" maxlength="1" data-index="0" autofocus>
+                <input type="text" class="otp-input" maxlength="1" data-index="1">
+                <input type="text" class="otp-input" maxlength="1" data-index="2">
+                <input type="text" class="otp-input" maxlength="1" data-index="3">
+            </div>
+
+            <button type="submit" class="verify-btn" disabled>Verify Code</button>
+            
+            <div class="success-message" id="successMessage">
+                ✓ Code verified successfully!
+            </div>
+        </form>
+
+        <p style="margin-top: 20px; color: #666; font-size: 14px;">
+            Didn't receive the code? 
+            <a href="#" class="resend-link">Resend Code</a>
+        </p>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
